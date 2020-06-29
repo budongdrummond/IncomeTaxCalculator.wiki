@@ -1,6 +1,6 @@
 # Welcome to the IncomeTaxCalculator wiki!
 
-This is my very first console application written in C#. I have included th eprinciple of enheritance, although, not all main pillars of enheritance has been applied. Although this is a basic programme, I feel its quite a challenging one to start with but this is what I have got so far.
+This is my very first console application written in C#. I have included the principle of inheritance, although, not all main pillars of inheritance has been applied. Although this is a basic programme, I feel its quite a challenging one to start with but this is what I have got so far.
 
 The main functionality in this programme is to calculate person's income tax for Scottish tax rate for 2020 to 2021 tax year.
 
@@ -10,9 +10,9 @@ The main functionality in this programme is to calculate person's income tax for
 2. If the user is paid on a 4 weekly basis but based on fix hours per week contract.
 3. If the user is on zero-hour contract, i.e., on hourly basis paid job. No fixed hours nor contract.
 
-### What else in consideration of income tax? its National Insurance contribution. This has not been implemented as yet.
+### What other thing is considerate as income tax? Answer is National Insurance contribution. This has not been implemented for now (29/06/20).
 
-National insurance would be deducted independently from any income tax calculation. It basically deduct a persons gross income with national insurance without the need of knowing anything else.
+**National insurance would be deducted independently from any income tax calculation**. It basically deduct a persons gross income with national insurance without the need of knowing anything else.
 
 ### So how the programme works?
 
@@ -26,7 +26,7 @@ After we have the, total taxable amount and national insurance contribution, we 
 
 ### How accurate is it?
 
-The calculation that is implemented in the programme is a text book tax calculator which can be found in online sources. Although saying that, the result should only be treated as estimation. The desired results should be within 5% tolerance level. Be mindful, the programme would only consider tax income and national insurance deductions and not include other things such as benefits nor pension contributions.
+The calculation that is implemented in the programme is a text book tax calculator which can be found in online sources. Although saying that, **the result should only be treated as estimation**. The desired results should be within 5% tolerance level. **Be mindful, the programme would only consider tax income and national insurance deductions and not include other things such as benefits nor pension contributions**.
 
 ### Would other factors such as pension & benefits counted in the programme?
 
@@ -36,9 +36,9 @@ At the moment of creation, the answer to that is no. But, if time permitted, tho
 
 I will try to be as simple as possible using the example below;
 
-let's assume users gross annual income is £30,000. This means the person's income are taxable across 3 different tax bands (technically 4 but the first tax bands are 0% and is a free personal allowance). If you look at the tax rates in the image above...
+let's _**assume users gross annual income is £30,000**_. This means the person's income are taxable across 3 different tax bands (technically 4 but the first tax bands are 0% and is a free personal allowance). If you look at the tax rates in the image above...
 
-He/She would be taxed at 0%, 19%, 20% and 21%. to calculate this we would need to do the following;
+**_He/She would be taxed at 0%, 19%, 20% and 21%. to calculate this we would need to do the following_**;
 
 1. from the known annual income of £30,000 we will need to deduct £12,500 for the personal allowance (the person would take home this amount tax-free).
 
