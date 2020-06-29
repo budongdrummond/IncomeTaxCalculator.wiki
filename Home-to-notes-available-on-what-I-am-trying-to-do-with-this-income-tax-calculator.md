@@ -18,7 +18,7 @@ Simply, the programme would ask the user with the 3 options. Any of the option s
 
 Once the gross income or estimated gross income is determined, the programme would use the Scottish income tax banding to iterate through each tax bands. from each of the tax bands the taxable amount would then be added up together.
 
-![](C:\Users\budon\Downloads\ScottishIncomeRates20_21.jpg)
+![Tax bands in Scottish budget](https://ichef.bbci.co.uk/news/amp/idt2/470/b4977a3d-d891-490c-8a2d-57bce5774f58?published=1581008324973)
 
 After we have the, total taxable amount and national insurance contribution, we can deduct the gross annual income from it to get our net annual income. to estimate net monthly income, we then dived the net annual income by 12. We should be able to estimate the net monthly salary for the user.
 
