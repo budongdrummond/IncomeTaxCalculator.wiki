@@ -1,6 +1,8 @@
 # Welcome to the IncomeTaxCalculator wiki!
 
-## A basic programme (sort of, not basic at all for me) to calculate a user's income tax for Scottish tax rate for 2020 to 2021 tax year.
+This is my very first console application written in C#. I have included th eprinciple of enheritance, although, not all main pillars of enheritance has been applied. Although this is a basic programme, I feel its quite a challenging one to start with but this is what I have got so far.
+
+The main functionality in this programme is to calculate person's income tax for Scottish tax rate for 2020 to 2021 tax year.
 
 ### What is needed prior to start the calculation, split into 3 options.
 
@@ -29,3 +31,25 @@ The calculation that is implemented in the programme is a text book tax calculat
 ### Would other factors such as pension & benefits counted in the programme?
 
 At the moment of creation, the answer to that is no. But, if time permitted, those factor can be added to the programme and should make the result even be more accurate (although it should still be treated as estimation).
+
+### how do you calculate the income tax?
+
+I will try to be as simple as possible using the example below;
+
+let's assume users gross annual income is £30,000. This means the person's income are taxable across 3 different tax bands (technically 4 but the first tax bands are 0% and is a free personal allowance). If you look at the tax rates in the image above...
+
+He/She would be taxed at 0%, 19%, 20% and 21%. to calculate this we would need to do the following;
+
+1. from the known annual income of £30,000 we will need to deduct £12,500 for the personal allowance (the person would take home this amount tax-free).
+
+2. With the deduction, we have a left-over of £17,500. Which we then use to calculate the next tax band (19%). To do this, we need to know maximum taxable amount for this tax band (the difference between the maximum & minimum thresholds on 19% starter rate tax band). E.g.,. max threshold for starter rate is £14,585 & min threshold for starter rate is £12,501. Therefore, the difference is £2,084 (this is the taxable amount for the starter rate) which taxed at 19% and gives us £395,96.
+
+3. We continue to the next tax band (20%). Conduct the previous left-over salary ($17,500) minus taxable amount of the previous tax band (£2,084). Once we have the figure (£15,416) we can continue with the calculation for basic tax rate (20%) using the same formulae in the point 2 above.
+
+4. Whenever the left-over salary is no longer larger then the next tax band rate thresholds differences (in this example, our remaining salary is at $4,843 and the differences between the maximum & minimum thresholds on 20% starter rate tax band is £10,573) we cannot go on to the next tax band. Instead with the remaining left-over we would calculate the the next tax band by multiplying the left-over by the next tax rate (21%)
+
+5. We add-up all of the tax calculated in each bands.
+
+6. Then minus the gross annual salary with the total tax amount to get net annual salary.
+
+7. For the national insurance calculation takes place in different part but the principle is the same.
