@@ -1,4 +1,4 @@
-# # Welcome to the IncomeTaxCalculator wiki!
+#Welcome to the IncomeTaxCalculator wiki!# 
 
 A basic programme (sort of, not basic at all for me) to calculate a user's income tax for Scottish tax rate for 2020 to 2021 tax year.
 
